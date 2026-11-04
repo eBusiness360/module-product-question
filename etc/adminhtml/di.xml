@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!--
+        Déclaration pour Maxcode_Core : bloc « À propos » en haut de la page de configuration du module
+        (onglet Maxcode). Sans Maxcode_Core, ce bloc est simplement ignoré : le module reste utilisable seul.
+        Les promotions de nouveaux modules n'apparaissent que sur la page de Maxcode_Core, jamais ici.
+    -->
+    <type name="Maxcode\Core\Model\Intro\IntroPool">
+        <arguments>
+            <argument name="intros" xsi:type="array">
+                <item name="maxcode_product_question" xsi:type="array">
+                    <item name="section" xsi:type="string">maxcode_product_question</item>
+                    <item name="module" xsi:type="string">Maxcode_ProductQuestion</item>
+                    <item name="points" xsi:type="array">
+                        <item name="0" xsi:type="string">A block at the bottom of the buying column on product pages, with a button to your contact form.</item>
+                        <item name="1" xsi:type="string">The message opens already started, with the product name and reference.</item>
+                        <item name="2" xsi:type="string">Links are signed: a forged address pre-fills nothing and reveals no product.</item>
+                        <item name="3" xsi:type="string">The title, the text and the button label can be changed for each store view.</item>
+                    </item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
+</config>

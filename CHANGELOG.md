@@ -1,0 +1,17 @@
+# Changelog — Maxcode_ProductQuestion
+
+Toutes les évolutions notables du module sont consignées ici.
+Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
+
+## [1.0.0] - 2026-10-28 — Bloc « une question sur ce produit ? »
+
+### Ajouté
+- Bloc en bas de la colonne d'achat de la fiche produit : titre, texte et bouton vers le formulaire de contact.
+- Le formulaire de contact s'ouvre avec le début du message déjà rédigé (nom et référence du produit).
+  Le lien est signé (clé de chiffrement du site) : une adresse fabriquée ne pré-remplit rien et ne révèle
+  aucun produit.
+- Réglages (Stores > Configuration > MAXCODE > Question produit) : activation, titre, texte et libellé du
+  bouton, par vue de magasin. Chaînes françaises embarquées dans `i18n/fr_FR.csv`.
+- Documentation embarquée (`README.md`, `README.fr.md`), affichée par Maxcode_Core dans l'administration.
+- Déclaration pour Maxcode_Core (`etc/adminhtml/di.xml`) : bloc « À propos » en haut de la page de configuration.
+  Sans dépendance : si Maxcode_Core est absent, elle est ignorée.

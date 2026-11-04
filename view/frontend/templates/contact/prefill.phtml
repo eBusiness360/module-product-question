@@ -1,0 +1,23 @@
+<?php
+/** @var \Magento\Framework\View\Element\Template $block */
+/** @var \Magento\Framework\View\Helper\SecureHtmlRenderer $secureRenderer */
+/** @var \Maxcode\ProductQuestion\ViewModel\ProductQuestion $viewModel */
+
+$viewModel = $block->getData('view_model');
+$message = $viewModel->getPrefillMessage();
+
+if ($message === '') {
+    return;
+}
+
+// Le champ n'est rempli que s'il est vide : un message déjà saisi ou conservé après une erreur reste intact.
+// Le message est écrit en \uXXXX (ASCII pur) : Breeze transforme les caractères accentués d'un script inline
+// en entités HTML, qui s'afficheraient telles quelles dans le champ.
+$script = '(function () {'
+    . 'var field = document.getElementById("comment");'
+    . 'if (field && !field.value) { field.value = '
+    . json_encode($message, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT)
+    . '; }'
+    . '}());';
+?>
+<?= /* @noEscape */ $secureRenderer->renderTag('script', [], $script, false) ?>

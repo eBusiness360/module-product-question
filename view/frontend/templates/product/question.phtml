@@ -1,0 +1,23 @@
+<?php
+/** @var \Magento\Catalog\Block\Product\View $block */
+/** @var \Magento\Framework\Escaper $escaper */
+/** @var \Maxcode\ProductQuestion\ViewModel\ProductQuestion $viewModel */
+
+$viewModel = $block->getData('view_model');
+$product = $block->getProduct();
+
+if (!$product || !$viewModel->isEnabled()) {
+    return;
+}
+?>
+<div class="maxcode-product-question" data-role="maxcode-product-question">
+    <div class="maxcode-product-question__body">
+        <p class="maxcode-product-question__title"><?= $escaper->escapeHtml($viewModel->getTitle()) ?></p>
+        <p class="maxcode-product-question__text"><?= $escaper->escapeHtml($viewModel->getText()) ?></p>
+    </div>
+    <a class="action secondary maxcode-product-question__action"
+       href="<?= $escaper->escapeUrl($viewModel->getQuestionUrl($product)) ?>"
+       rel="nofollow">
+        <span><?= $escaper->escapeHtml($viewModel->getButtonLabel()) ?></span>
+    </a>
+</div>

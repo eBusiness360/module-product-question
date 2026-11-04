@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!--
+    Bloc « une question sur ce produit ? » en bas de la colonne d'achat de la fiche produit.
+    Le thème peut le déplacer ou le reclasser (même nom de bloc).
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <css src="Maxcode_ProductQuestion::css/product-question.css"/>
+    </head>
+    <body>
+        <referenceContainer name="product.info.main">
+            <block class="Magento\Catalog\Block\Product\View"
+                   name="maxcode.product.question"
+                   template="Maxcode_ProductQuestion::product/question.phtml"
+                   after="-">
+                <arguments>
+                    <argument name="view_model" xsi:type="object">Maxcode\ProductQuestion\ViewModel\ProductQuestion</argument>
+                </arguments>
+            </block>
+        </referenceContainer>
+    </body>
+</page>

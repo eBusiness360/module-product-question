@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!--
+    Pré-remplit le message du formulaire de contact quand on y arrive depuis la fiche d'un produit.
+    Fonctionne avec le formulaire natif et avec une surcharge de thème, tant que le champ garde l'id « comment ».
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceContainer name="content">
+            <block class="Magento\Framework\View\Element\Template"
+                   name="maxcode.product.question.prefill"
+                   template="Maxcode_ProductQuestion::contact/prefill.phtml"
+                   after="-">
+                <arguments>
+                    <argument name="view_model" xsi:type="object">Maxcode\ProductQuestion\ViewModel\ProductQuestion</argument>
+                </arguments>
+            </block>
+        </referenceContainer>
+    </body>
+</page>

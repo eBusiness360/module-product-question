@@ -1,0 +1,35 @@
+// Maxcode_ProductQuestion — styles neutres, repris par la palette du thème (currentColor, bordure discrète).
+// Un thème peut les ajuster avec les propriétés --mpq-* ou en surchargeant .maxcode-product-question.
+
+.maxcode-product-question {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 16px;
+    margin: 16px 0;
+    padding: 14px 16px;
+    border: 1px solid var(--mpq-border, rgba(0, 0, 0, .12));
+    border-radius: var(--mpq-radius, 8px);
+    background: var(--mpq-background, transparent);
+
+    &__body {
+        flex: 1 1 220px;
+        min-width: 0;
+    }
+
+    &__title {
+        margin: 0;
+        font-weight: 700;
+    }
+
+    &__text {
+        margin: 2px 0 0;
+        font-size: .9em;
+        opacity: .8;
+    }
+
+    &__action {
+        flex: 0 0 auto;
+    }
+}
