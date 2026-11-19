@@ -3,6 +3,11 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.1] - 2026-11-19
+
+### Corrigé
+- Le fichier `LICENSE` est désormais le CLUF des modules gratuits (la version 1.0.0 contenait par erreur le texte de la licence payante, alors que le module est gratuit).
+
 ## [1.0.0] - 2026-10-28 — Bloc « une question sur ce produit ? »
 
 ### Ajouté
