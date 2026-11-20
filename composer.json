@@ -2,7 +2,7 @@
     "name": "maxcode/module-product-question",
     "description": "Product page block that sends shoppers to the contact form with the product already mentioned, for Magento 2.",
     "type": "magento2-module",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "license": "proprietary",
     "require": {
         "php": "~8.2.0||~8.3.0||~8.4.0",
