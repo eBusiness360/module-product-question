@@ -3,7 +3,7 @@
         xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
     <!--
         Déclaration pour Maxcode_Core : bloc « À propos » en haut de la page de configuration du module
-        (onglet Maxcode). Sans Maxcode_Core, ce bloc est simplement ignoré : le module reste utilisable seul.
+        (onglet Maxcode).
         Les promotions de nouveaux modules n'apparaissent que sur la page de Maxcode_Core, jamais ici.
     -->
     <type name="Maxcode\Core\Model\Intro\IntroPool">

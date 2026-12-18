@@ -3,6 +3,7 @@
         xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
     <module name="Maxcode_ProductQuestion">
         <sequence>
+            <module name="Maxcode_Core"/>
             <module name="Magento_Catalog"/>
             <module name="Magento_Contact"/>
         </sequence>
