@@ -49,7 +49,7 @@ ou supérieur.
 
 ## Utilisation
 
-Allez dans **Stores > Configuration > Maxcode > Question produit** :
+Allez dans **Stores > Configuration > Maxcode by eBusiness360.fr > Question produit** :
 
 | Réglage | Rôle |
 |---|---|

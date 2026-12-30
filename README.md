@@ -46,7 +46,7 @@ The module has no database schema. Requirements: Magento Open Source or Adobe Co
 
 ## Usage
 
-Go to **Stores > Configuration > Maxcode > Product Question**:
+Go to **Stores > Configuration > Maxcode by eBusiness360.fr > Product Question**:
 
 | Setting | Role |
 |---|---|

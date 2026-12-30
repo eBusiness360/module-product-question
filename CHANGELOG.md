@@ -3,6 +3,12 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [Non publié]
+
+### Modifié
+- L'onglet de configuration s'appelle « Maxcode by eBusiness360.fr », comme dans les autres modules Maxcode.
+- Documentation : mêmes commandes d'installation et de mise à jour que les autres modules Maxcode.
+
 ## [1.0.3] - 2026-12-18 — Maxcode Core installé avec le module
 
 ### Modifié
