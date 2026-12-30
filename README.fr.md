@@ -31,7 +31,7 @@
 ## Installation
 
 ```bash
-composer require maxcode/module-product-question
+composer require "maxcode/module-product-question:*"
 bin/magento module:enable Maxcode_ProductQuestion
 bin/magento setup:upgrade
 bin/magento cache:flush
